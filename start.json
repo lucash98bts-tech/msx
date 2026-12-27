@@ -1,5 +1,5 @@
 {
   "name": "LA Entretenimento",
   "version": "0.1.0",
-  "parameter": "content:https://lucash98bts-tech.github.io/la-entretenimento-msx/home.json"
+  "parameter": "content:https://raw.githubusercontent.com/lucash98bts-tech/la-entretenimento-msx/refs/heads/main/home.json"
 }
