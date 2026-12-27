@@ -1,8 +1,8 @@
 {
   "name": "LA Entretenimento",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "headline": "LA ENTRETENIMENTO",
-  "extension": "Protótipo · v0.1.1",
+  "extension": "Protótipo · v0.1.2",
   "type": "pages",
   "cache": true,
   "reuse": true,
@@ -51,7 +51,10 @@
                       "title": "Sinal de teste HLS",
                       "titleFooter": "Apple · Bip Bop",
                       "playerLabel": "Sinal de teste HLS — Apple",
-                      "action": "video:https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+                      "action": "video:https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8",
+                      "properties": {
+                        "trigger:background": "quiet"
+                      }
                     }
                   ]
                 }
@@ -532,7 +535,7 @@
                     "layout": "0,0,12,2",
                     "color": "#342921",
                     "headline": "LA Entretenimento",
-                    "text": "Versão 0.1.0 · Protótipo LG / Samsung. Nenhum servidor ou cliente real configurado."
+                    "text": "Versão 0.1.2 · Protótipo LG / Samsung. Nenhum servidor ou cliente real configurado."
                   },
                   {
                     "type": "default",
@@ -540,7 +543,7 @@
                     "color": "#171512",
                     "title": "Sobre o teste",
                     "icon": "info",
-                    "action": "info:Catálogo fictício, sem transmissão. Use as setas, OK e Voltar para testar."
+                    "action": "info:Catálogo fictício. O sinal técnico HLS permite testar reprodução. Use as setas, OK e Voltar."
                   },
                   {
                     "type": "default",
