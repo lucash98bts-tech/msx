@@ -1,8 +1,8 @@
 {
   "name": "LA Entretenimento",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "headline": "LA ENTRETENIMENTO",
-  "extension": "Protótipo · v0.1",
+  "extension": "Protótipo · v0.1.1",
   "type": "pages",
   "cache": true,
   "reuse": true,
@@ -32,6 +32,30 @@
           "data": {
             "headline": "TV ao vivo",
             "menu": [
+              {
+                "id": "teste-hls",
+                "label": "Teste de vídeo",
+                "extensionLabel": "1",
+                "data": {
+                  "type": "pages",
+                  "headline": "Teste de vídeo",
+                  "template": {
+                    "type": "default",
+                    "layout": "0,0,6,3",
+                    "color": "#654A27",
+                    "icon": "#D8B66B:tv",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Sinal de teste HLS",
+                      "titleFooter": "Apple · Bip Bop",
+                      "playerLabel": "Sinal de teste HLS — Apple",
+                      "action": "video:https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+                    }
+                  ]
+                }
+              },
               {
                 "id": "categoria-0",
                 "label": "Notícias",
@@ -535,7 +559,7 @@
           "type": "space",
           "layout": "0,5,12,1",
           "color": "#171512",
-          "text": "Modo demonstração · Catálogo fictício · Sem acesso a servidores",
+          "text": "Modo demonstração · Vídeo de teste disponível em TV ao vivo",
           "alignment": "center",
           "centration": "text"
         }
