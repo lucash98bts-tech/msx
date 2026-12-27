@@ -14,11 +14,8 @@
           "type": "space",
           "layout": "0,0,12,3",
           "color": "#503B24",
-          "headline": "LA ENTRETENIMENTO",
-          "text": [
-            "Bem-vindo à sua nova experiência na TV.",
-            "Use as setas do controle para escolher uma categoria."
-          ],
+          "headline": "Bem-vindo!",
+          "text": "Use as setas do controle para escolher uma categoria.",
           "alignment": "center",
           "centration": "text"
         },
@@ -33,7 +30,7 @@
           "iconSize": "large",
           "action": "menu:data",
           "data": {
-            "headline": "LA ENTRETENIMENTO · TV ao vivo",
+            "headline": "TV ao vivo",
             "menu": [
               {
                 "id": "categoria-0",
@@ -154,7 +151,7 @@
           "iconSize": "large",
           "action": "menu:data",
           "data": {
-            "headline": "LA ENTRETENIMENTO · Filmes",
+            "headline": "Filmes",
             "menu": [
               {
                 "id": "categoria-0",
@@ -167,7 +164,7 @@
                   "headline": "Ação",
                   "template": {
                     "type": "separate",
-                    "layout": "0,0,3,3",
+                    "layout": "0,0,2,3",
                     "color": "#342921",
                     "icon": "msx-white-soft:movie",
                     "iconSize": "large"
@@ -217,7 +214,7 @@
                   "headline": "Comédia",
                   "template": {
                     "type": "separate",
-                    "layout": "0,0,3,3",
+                    "layout": "0,0,2,3",
                     "color": "#342921",
                     "icon": "msx-white-soft:movie",
                     "iconSize": "large"
@@ -257,7 +254,7 @@
                   "headline": "Drama",
                   "template": {
                     "type": "separate",
-                    "layout": "0,0,3,3",
+                    "layout": "0,0,2,3",
                     "color": "#342921",
                     "icon": "msx-white-soft:movie",
                     "iconSize": "large"
@@ -302,7 +299,7 @@
                   "headline": "Aventura",
                   "template": {
                     "type": "separate",
-                    "layout": "0,0,3,3",
+                    "layout": "0,0,2,3",
                     "color": "#342921",
                     "icon": "msx-white-soft:movie",
                     "iconSize": "large"
@@ -337,7 +334,7 @@
                   "headline": "Animação",
                   "template": {
                     "type": "separate",
-                    "layout": "0,0,3,3",
+                    "layout": "0,0,2,3",
                     "color": "#342921",
                     "icon": "msx-white-soft:movie",
                     "iconSize": "large"
@@ -380,7 +377,7 @@
           "iconSize": "large",
           "action": "menu:data",
           "data": {
-            "headline": "LA ENTRETENIMENTO · Séries",
+            "headline": "Séries",
             "menu": [
               {
                 "id": "categoria-0",
@@ -393,7 +390,7 @@
                   "headline": "Drama",
                   "template": {
                     "type": "separate",
-                    "layout": "0,0,3,3",
+                    "layout": "0,0,2,3",
                     "color": "#342921",
                     "icon": "msx-white-soft:tv",
                     "iconSize": "large"
@@ -428,7 +425,7 @@
                   "headline": "Aventura",
                   "template": {
                     "type": "separate",
-                    "layout": "0,0,3,3",
+                    "layout": "0,0,2,3",
                     "color": "#342921",
                     "icon": "msx-white-soft:tv",
                     "iconSize": "large"
@@ -468,7 +465,7 @@
                   "headline": "Comédia",
                   "template": {
                     "type": "separate",
-                    "layout": "0,0,3,3",
+                    "layout": "0,0,2,3",
                     "color": "#342921",
                     "icon": "msx-white-soft:tv",
                     "iconSize": "large"
