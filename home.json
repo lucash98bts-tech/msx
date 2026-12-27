@@ -1,0 +1,548 @@
+{
+  "name": "LA Entretenimento",
+  "version": "0.1.0",
+  "headline": "LA ENTRETENIMENTO",
+  "extension": "Protótipo · v0.1",
+  "type": "pages",
+  "cache": true,
+  "reuse": true,
+  "pages": [
+    {
+      "items": [
+        {
+          "id": "welcome",
+          "type": "space",
+          "layout": "0,0,12,3",
+          "color": "#503B24",
+          "headline": "LA ENTRETENIMENTO",
+          "text": [
+            "Bem-vindo à sua nova experiência na TV.",
+            "Use as setas do controle para escolher uma categoria."
+          ],
+          "alignment": "center",
+          "centration": "text"
+        },
+        {
+          "id": "nav-0",
+          "type": "default",
+          "layout": "0,3,3,2",
+          "color": "#86602D",
+          "title": "TV ao vivo",
+          "alignment": "title-center",
+          "icon": "#D8B66B:tv",
+          "iconSize": "large",
+          "action": "menu:data",
+          "data": {
+            "headline": "LA ENTRETENIMENTO · TV ao vivo",
+            "menu": [
+              {
+                "id": "categoria-0",
+                "label": "Notícias",
+                "extensionLabel": "3",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Notícias",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,4,2",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:tv",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Jornal Demo",
+                      "color": "#264B58",
+                      "action": "info:Jornal Demo — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Notícias 24",
+                      "color": "#5A3935",
+                      "action": "info:Notícias 24 — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Mundo em Foco",
+                      "color": "#4B4770",
+                      "action": "info:Mundo em Foco — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "categoria-1",
+                "label": "Esportes",
+                "extensionLabel": "2",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Esportes",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,4,2",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:tv",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Arena Demo",
+                      "color": "#5A3935",
+                      "action": "info:Arena Demo — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Esporte Total",
+                      "color": "#4B4770",
+                      "action": "info:Esporte Total — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "categoria-2",
+                "label": "Documentários",
+                "extensionLabel": "4",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Documentários",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,4,2",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:tv",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Natureza Demo",
+                      "color": "#4B4770",
+                      "action": "info:Natureza Demo — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Ciência Demo",
+                      "color": "#34514A",
+                      "action": "info:Ciência Demo — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "História Demo",
+                      "color": "#6A5132",
+                      "action": "info:História Demo — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Viagens Demo",
+                      "color": "#3A3F51",
+                      "action": "info:Viagens Demo — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "nav-1",
+          "type": "default",
+          "layout": "3,3,3,2",
+          "color": "#342921",
+          "title": "Filmes",
+          "alignment": "title-center",
+          "icon": "#D8B66B:movie",
+          "iconSize": "large",
+          "action": "menu:data",
+          "data": {
+            "headline": "LA ENTRETENIMENTO · Filmes",
+            "menu": [
+              {
+                "id": "categoria-0",
+                "label": "Ação",
+                "extensionLabel": "6",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Ação",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,3,3",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:movie",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Horizonte Vermelho",
+                      "color": "#264B58",
+                      "action": "info:Horizonte Vermelho — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Rota Zero",
+                      "color": "#5A3935",
+                      "action": "info:Rota Zero — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Código da Meia-Noite",
+                      "color": "#4B4770",
+                      "action": "info:Código da Meia-Noite — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Último Refúgio",
+                      "color": "#34514A",
+                      "action": "info:Último Refúgio — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Ponto de Partida",
+                      "color": "#6A5132",
+                      "action": "info:Ponto de Partida — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Linha do Norte",
+                      "color": "#3A3F51",
+                      "action": "info:Linha do Norte — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "categoria-1",
+                "label": "Comédia",
+                "extensionLabel": "4",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Comédia",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,3,3",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:movie",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Férias Improváveis",
+                      "color": "#5A3935",
+                      "action": "info:Férias Improváveis — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Um Plano Perfeito?",
+                      "color": "#4B4770",
+                      "action": "info:Um Plano Perfeito? — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Dia de Sorte",
+                      "color": "#34514A",
+                      "action": "info:Dia de Sorte — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Café para Dois",
+                      "color": "#6A5132",
+                      "action": "info:Café para Dois — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "categoria-2",
+                "label": "Drama",
+                "extensionLabel": "5",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Drama",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,3,3",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:movie",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Cartas de Amanhã",
+                      "color": "#4B4770",
+                      "action": "info:Cartas de Amanhã — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Além da Janela",
+                      "color": "#34514A",
+                      "action": "info:Além da Janela — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "O Caminho de Casa",
+                      "color": "#6A5132",
+                      "action": "info:O Caminho de Casa — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "O Jardim Silencioso",
+                      "color": "#3A3F51",
+                      "action": "info:O Jardim Silencioso — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "A Estação Perdida",
+                      "color": "#264B58",
+                      "action": "info:A Estação Perdida — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "categoria-3",
+                "label": "Aventura",
+                "extensionLabel": "3",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Aventura",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,3,3",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:movie",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Vale das Nuvens",
+                      "color": "#34514A",
+                      "action": "info:Vale das Nuvens — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Mar Aberto",
+                      "color": "#6A5132",
+                      "action": "info:Mar Aberto — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Expedição Aurora",
+                      "color": "#3A3F51",
+                      "action": "info:Expedição Aurora — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "categoria-4",
+                "label": "Animação",
+                "extensionLabel": "4",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Animação",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,3,3",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:movie",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Mundo de Papel",
+                      "color": "#6A5132",
+                      "action": "info:Mundo de Papel — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Estrela de Vidro",
+                      "color": "#3A3F51",
+                      "action": "info:Estrela de Vidro — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Pequenos Exploradores",
+                      "color": "#264B58",
+                      "action": "info:Pequenos Exploradores — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "A Ilha Flutuante",
+                      "color": "#5A3935",
+                      "action": "info:A Ilha Flutuante — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "nav-2",
+          "type": "default",
+          "layout": "6,3,3,2",
+          "color": "#342921",
+          "title": "Séries",
+          "alignment": "title-center",
+          "icon": "#D8B66B:tv",
+          "iconSize": "large",
+          "action": "menu:data",
+          "data": {
+            "headline": "LA ENTRETENIMENTO · Séries",
+            "menu": [
+              {
+                "id": "categoria-0",
+                "label": "Drama",
+                "extensionLabel": "3",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Drama",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,3,3",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:tv",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "A Cidade Adormecida",
+                      "color": "#264B58",
+                      "action": "info:A Cidade Adormecida — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Linhas Cruzadas",
+                      "color": "#5A3935",
+                      "action": "info:Linhas Cruzadas — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Perto do Amanhã",
+                      "color": "#4B4770",
+                      "action": "info:Perto do Amanhã — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "categoria-1",
+                "label": "Aventura",
+                "extensionLabel": "4",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Aventura",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,3,3",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:tv",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Rumo ao Sul",
+                      "color": "#5A3935",
+                      "action": "info:Rumo ao Sul — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Expedição Azul",
+                      "color": "#4B4770",
+                      "action": "info:Expedição Azul — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Atlas Secreto",
+                      "color": "#34514A",
+                      "action": "info:Atlas Secreto — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Além do Mapa",
+                      "color": "#6A5132",
+                      "action": "info:Além do Mapa — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "categoria-2",
+                "label": "Comédia",
+                "extensionLabel": "2",
+                "data": {
+                  "type": "pages",
+                  "cache": true,
+                  "reuse": true,
+                  "headline": "Comédia",
+                  "template": {
+                    "type": "separate",
+                    "layout": "0,0,3,3",
+                    "color": "#342921",
+                    "icon": "msx-white-soft:tv",
+                    "iconSize": "large"
+                  },
+                  "items": [
+                    {
+                      "title": "Prédio 12",
+                      "color": "#4B4770",
+                      "action": "info:Prédio 12 — item fictício. Reprodução ainda não implementada."
+                    },
+                    {
+                      "title": "Vizinhos por Acaso",
+                      "color": "#34514A",
+                      "action": "info:Vizinhos por Acaso — item fictício. Reprodução ainda não implementada."
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "nav-3",
+          "type": "default",
+          "layout": "9,3,3,2",
+          "color": "#342921",
+          "title": "Ajustes",
+          "alignment": "title-center",
+          "icon": "#D8B66B:settings",
+          "iconSize": "large",
+          "action": "content:data",
+          "data": {
+            "type": "pages",
+            "headline": "Ajustes",
+            "pages": [
+              {
+                "items": [
+                  {
+                    "type": "space",
+                    "layout": "0,0,12,2",
+                    "color": "#342921",
+                    "headline": "LA Entretenimento",
+                    "text": "Versão 0.1.0 · Protótipo LG / Samsung. Nenhum servidor ou cliente real configurado."
+                  },
+                  {
+                    "type": "default",
+                    "layout": "0,2,6,2",
+                    "color": "#171512",
+                    "title": "Sobre o teste",
+                    "icon": "info",
+                    "action": "info:Catálogo fictício, sem transmissão. Use as setas, OK e Voltar para testar."
+                  },
+                  {
+                    "type": "default",
+                    "layout": "6,2,6,2",
+                    "color": "#171512",
+                    "title": "Voltar",
+                    "action": "back"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "status",
+          "type": "space",
+          "layout": "0,5,12,1",
+          "color": "#171512",
+          "text": "Modo demonstração · Catálogo fictício · Sem acesso a servidores",
+          "alignment": "center",
+          "centration": "text"
+        }
+      ]
+    }
+  ]
+}
