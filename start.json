@@ -1,5 +1,5 @@
 {
   "name": "LA Entretenimento",
-  "version": "0.1.3",
-  "parameter": "content:https://raw.githubusercontent.com/lucash98bts-tech/msx/dd30eaa21e3ec0a56f46cb35ce5797085eaf85c2/home.json"
+  "version": "0.1.4",
+  "parameter": "content:request:interaction:init@https://project--cf6bcfbf-2bff-4da0-9e03-5235608b456e-dev.lovable.app/api/public/msx/plugin.html"
 }
